@@ -1,32 +1,32 @@
-Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Index,LCSC#,MPN,Package,RoHS,MOQ,Multiple
-Red 645nm LED 0603,Part,100,0.0078,0.78,https://lcsc.com KENTO,Grant,1,C2286,KT-0603R,0603,yes,100,100
-Inductor 2.2uH,Part,10,0.0553,0.55,https://lcsc.com
-USB-C Receptacle 16P,Part,5,0.1737,0.87,https://lcsc.com Hroparts,Grant,3,C165948,TYPE-C-31-M-12,SMD,yes,5,5
-Step-Down Regulator 3A,Part,10,0.0652,0.65,https://lcsc.com
-Resistor 1k 0603,Part,100,0.0015,0.15,https://lcsc.com
-Resistor 22R 0603,Part,100,0.0014,0.14,https://lcsc.com
-Resistor 15k 0603,Part,100,0.0024,0.24,https://lcsc.com
-Resistor 10k 0603,Part,100,0.0014,0.14,https://lcsc.com
-Resistor 33k 0603,Part,100,0.0018,0.18,https://lcsc.com
-Resistor 5.1k 0603,Part,100,0.0014,0.14,https://lcsc.com
-Capacitor 22uF 0805,Part,20,0.0461,0.92,https://lcsc.com
-Diode 40V 3A SMA,Part,20,0.0347,0.69,https://lcsc.com
-ESD Diode SOT-23-6,Part,10,0.045,0.45,https://lcsc.com PUBLIC,Grant,13,C2827654,USBLC6-2SC6,SOT-23-6,yes,10,10
-Connector Header 2P,Part,3,0.2055,0.62,https://lcsc.com,"SMD,P=2mm,Surface Mount,Right Angle",yes,3,3
-Nano SIM Connector,Part,1,0.4056,0.41,https://lcsc.com
-Soldering Accessories,Part,1,35.00,35.00,https://aliexpress.us,,,,,,,
-Soldering Station,Part,1,86.00,86.00,https://aliexpress.us,,,,,,,
-mPCI-E Connector 52P,Part,1,0.8863,0.89,https://lcsc.com,"SMD,P=0.8mm,Surface Mount,Right Angle",yes,1,1
-Tantalum Cap 470uF,Part,1,1.4046,1.40,https://lcsc.com,"SMD,4.3x7.3mm",yes,1,1
-Capacitor 33pF 0603,Part,100,0.0031,0.31,https://lcsc.com
-Capacitor 100nF 0603,Part,100,0.0043,0.43,https://lcsc.com
-4G LTE Module,Part,1,75.00,75.00,https://ebay.com pcie,,,
-3D Print,3D printed,1,7.50,7.50,,printing legion,Grant,,,,,,,
-PCB,PCB,1,7.50,7.50,https://jlcpcb.com,,,,,,,
-Nano SIM Card,Part,1,21.00,21.00,https://eiotclub.com club,Grant,,,,,,,
-Antenna,Part,1,13.50,13.50,https://ebay.com,,,,,,,
-Antenna Cord,Part,1,8.00,8.00,https://rokland.com,,,,,,,
-eBay Shipping,Shipping,1,10.00,10.00,https://ebay.com,,,,,,,
-LCSC Shipping,Part,1,15.00,15.00,https://lcsc.com,,,,,,,
-Antenna Cord Shipping,Part,1,6.00,6.00,https://rokland.com,,,,,,,
-Total,,,,294.46,,,,,,,,,,
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,Index,LCSC#,MPN,Package,RoHS,MOQ,Multiple
+Red 645nm LED Indication - Discrete 2.4V 0603,Part,100,0.0078,0.78,https://www.lcsc.com/product-detail/C2286.html,Hubei KENTO Elec,Grant,,1,C2286,KT-0603R,0603,yes,100,100
+DMBJ PNLS4030-2R2M 2.2UH,Part,10,0.0553,0.55,https://www.lcsc.com/product-detail/C2849468.html?s_z=n_q_C2849468&globalKeyword=C2849468,Sunlord,Grant,,2,C36409,SWPA4030S2R2MT,4x4,yes,10,10
+USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount,Part,5,0.1737,0.87,https://www.lcsc.com/product-detail/C165948.html,Korean Hroparts Elec,Grant,,3,C165948,TYPE-C-31-M-12,SMD,yes,5,5
+580kHz Step-down type Adjustable 768mV~7V 3A SOT-23-THIN-6 Voltage Regulators - DC DC Switching Regulators RoHS,Part,10,0.0652,0.65,https://www.lcsc.com/product-detail/C116592.html,TI,Grant,,4,C116592,TPS563201DDCR,SOT-23-THIN-6,yes,10,10
+1kΩ ±1% 100mW 0603 Thick Film Resistor,Part,100,0.0015,0.15,https://www.lcsc.com/product-detail/C21190.html,UNI-ROYAL,Grant,,5,C21190,0603WAF1001T5E,0603,yes,100,100
+22Ω ±1% 100mW 0603 Thick Film Resistor,Part,100,0.0014,0.14,https://www.lcsc.com/product-detail/C23345.html,UNI-ROYAL,Grant,,6,C23345,0603WAF220JT5E,0603,yes,100,100
+15kΩ ±1% 100mW 0603 Thick Film Resistor,Part,100,0.0024,0.24,https://www.lcsc.com/product-detail/C22809.html,UNI-ROYAL,Grant,,7,C22809,0603WAF1502T5E,0603,yes,100,100
+10kΩ ±1% 100mW 0603 Thick Film Resistor,Part,100,0.0014,0.14,https://www.lcsc.com/product-detail/C25804.html,UNI-ROYAL,Grant,,8,C25804,0603WAF1002T5E,0603,yes,100,100
+33kΩ ±1% 100mW 0603 Thick Film Resistor,Part,100,0.0018,0.18,https://www.lcsc.com/product-detail/C4216.html,UNI-ROYAL,Grant,,9,C4216,0603WAF3302T5E,0603,yes,100,100
+5.1kΩ ±1% 100mW 0603 Thick Film Resistor,Part,100,0.0014,0.14,https://www.lcsc.com/product-detail/C23186.html,UNI-ROYAL,Grant,,10,C23186,0603WAF5101T5E,0603,yes,100,100
+22uF ±20% 25V Ceramic Capacitor X5R 0805,Part,20,0.0461,0.92,https://www.lcsc.com/product-detail/C45783.html,Samsung Electro-Mechanics,Grant,,11,C45783,CL21A226MAQNNNE,0805,yes,20,20
+Diode Independent 40V 3A Surface Mount SMA(DO-214AC),Part,20,0.0347,0.69,https://www.lcsc.com/product-detail/C8678.html,MDD(Microdiode Semiconductor),Grant,,12,C8678,SS34,SMA(DO-214AC),yes,20,20
+12VC Clamp 6A Ipp ESD DIODE SOT-23-6,Part,10,0.045,0.45,https://www.lcsc.com/product-detail/C2827654.html,TECH PUBLIC,Grant,,13,C2827654,USBLC6-2SC6,SOT-23-6,yes,10,10
+"Connector Header 2 position 2mm Pitch 2A Surface Mount, Right Angle -25℃~+85℃",Part,3,0.2055,0.62,https://www.lcsc.com/product-detail/C295747.html,JST,Grant,,14,C295747,S2B-PH-SM4-TB(LF)(SN),"SMD,P=2mm,Surface Mount,Right Angle",yes,3,3
+Card Connector NANO SIM Push-Push Surface Mount,Part,1,0.4056,0.41,https://www.lcsc.com/product-detail/C266888.html,XUNPU,Grant,,15,C266888,SMN-303,SMD,yes,1,1
+soldering accesories,Part,1,35.00,35.00,https://www.aliexpress.us/w/wholesale-soldering-accesories.html?spm=a2g0o.detail.search.0,aliexpress,Grant,look add the docs in onshape,,,,,,,
+soldering station with hot air,Part,1,86.00,86.00,https://www.aliexpress.us/item/3256808793388724.html,kaisi,Grant,,,,,,,,
+"52 Position Connector mPCI-E 0.8mm Surface Mount, Right Angle",Part,1,0.8863,0.89,https://www.lcsc.com/product-detail/C266899.html,XUNPU,Grant,,16,C266899,PCIE-52P52H,"SMD,P=0.8mm,Surface Mount,Right Angle",yes,1,1
+"470uF ±20% 6.3V Tantalum Capacitors 18mΩ@100kHz SMD,4.3x7.3mm",Part,1,1.4046,1.40,https://www.lcsc.com/product-detail/C402828.html,PANASONIC,Grant,,17,C402828,6TPE470MI,"SMD,4.3x7.3mm",yes,1,1
+33pF ±5% 50V Ceramic Capacitor C0G 0603,Part,100,0.0031,0.31,https://www.lcsc.com/product-detail/C18220913.html,HRE,Grant,,18,C18220913,CSA0603C0G330J500JT,0603,yes,100,100
+100nF ±10% 50V Ceramic Capacitor X7R 0603,Part,100,0.0043,0.43,https://www.lcsc.com/product-detail/C14663.html,YAGEO,Grant,,19,C14663,CC0603KRX7R9BB104,0603,yes,100,100
+4G EC25-AF/EC25AFFA-512-SGAS EC25 Mini Pcie FDD-LTE B2/B4/B5/B12/B13/B14/B66/B71,Part,1,75.00,75.00,https://www.ebay.com/itm/153890433665,Quectel,Grant,,,4G EC25-AF/EC25AFFA-512-SGAS EC25 Mini Pcie FDD-LTE B2/B4/B5/B12/B13/B14/B66/B71,4G EC25-AF/EC25AFFA-512-SGAS EC25 Mini Pcie FDD-LTE B2/B4/B5/B12/B13/B14/B66/B71,mini pcie,,,
+3d print,3D printed,1,7.50,7.50,,printing legion,Grant,,,,,,,,
+pcb,PCB,1,7.50,7.50,https://cart.jlcpcb.com/shopcart/cart/,jlc,Grant,,,,,,,,
+nano SIM,Part,1,21.00,21.00,https://www.eiotclub.com/products/4g-lte-prepaid-sim-card-tmobile-att?variant=41318613287045,eiot club,Grant,,,,,,,,
+antenna,Part,1,13.50,13.50,https://www.ebay.com/itm/168058264781,ebay,Grant,,,,,,,,
+antenna cord,Part,1,8.00,8.00,https://store.rokland.com/products/2-pack-ufl-ipex4-mhf4-to-sma-female-pigtail-antenna-wifi-iot-dev-cable,rokland,Grant,,,,,,,,
+shipping for ebay,Shipping,1,10.00,10.00,https://pay.ebay.com/rgxo?action=view&sessionid=1927339687,ebay,Grant,,,,,,,,
+shipping and handling for lcsc,Part,1,15.00,15.00,https://www.lcsc.com/checkout,lcsc,Grant,,,,,,,,
+shipping for antenna cord,Part,1,6.00,6.00,https://store.rokland.com/checkouts/cn/hWNKpVkHGxWHyyZTbLeO7qbq/en?_r=AQABJOXSlZnhtN7YczV2ksJj80wg4Swu3qhfc5QYFV9p5yc6Ad7w,rokland,Grant,,,,,,,,
+Total,,,,294.46,,,,,,,,,,,
